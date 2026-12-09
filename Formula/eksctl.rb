@@ -5,15 +5,15 @@
 class Eksctl < Formula
   desc "The official CLI for Amazon EKS"
   homepage "https://eksctl.io/"
-  version "0.233.0"
+  version "0.234.0"
 
   depends_on "aws-iam-authenticator"
   depends_on "kubernetes-cli"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Darwin_amd64.tar.gz"
-      sha256 "fd33b6b79d83b82e4e35cd9a2cd2dabc639165670f38a29f9b36683925460bdf"
+      url "https://github.com/eksctl-io/eksctl/releases/download/v0.234.0/eksctl_Darwin_amd64.tar.gz"
+      sha256 "825a37e2474c65289114f480ecdc936a54cb21585f960efbd0b15456b7fc907a"
 
       def install
         bin.install "eksctl"
@@ -28,8 +28,8 @@ class Eksctl < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Darwin_arm64.tar.gz"
-      sha256 "38d346bb699ac6ce27f7dfa3c6ee579561607a398a78522ed19f9999f58e3859"
+      url "https://github.com/eksctl-io/eksctl/releases/download/v0.234.0/eksctl_Darwin_arm64.tar.gz"
+      sha256 "1b12a15cf87cff962c8089beac18a4878d805656885dc77d4f0c554bae946ad8"
 
       def install
         bin.install "eksctl"
@@ -47,8 +47,8 @@ class Eksctl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Linux_amd64.tar.gz"
-      sha256 "0ee41167c9fd47b038ee9f35edda4cd5a653317d9580e819d8acd7ac101ef1fa"
+      url "https://github.com/eksctl-io/eksctl/releases/download/v0.234.0/eksctl_Linux_amd64.tar.gz"
+      sha256 "d79a3fb8f60031685b685718d4fcf7ca11cc55f1eb35e441c95a8f4c57c8dae2"
       def install
         bin.install "eksctl"
 
@@ -62,8 +62,8 @@ class Eksctl < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Linux_arm64.tar.gz"
-      sha256 "e3e29f7f3a3669f1d36f5a40e2ff09371002dcbb18598598b346a1d9130b0ff1"
+      url "https://github.com/eksctl-io/eksctl/releases/download/v0.234.0/eksctl_Linux_arm64.tar.gz"
+      sha256 "fbea99d793395e5931e9403974f375b66f8d67dba87cd5c89e94b46b3729da6e"
       def install
         bin.install "eksctl"
 
